@@ -45,7 +45,7 @@ Cần ổ đĩa còn trống khoảng 600 MB.
 xattr -dr com.apple.quarantine "/Applications/TAKI Office Viet.app"
 ```
 
-Không biết máy dùng chip gì: bấm  → **About This Mac**. Dòng "Chip: Apple M…" thì dùng bản `arm64`; dòng "Processor: Intel" thì dùng bản `x64`.
+Không biết máy dùng chip gì: bấm menu Apple (góc trên bên trái) → **About This Mac**. Dòng "Chip: Apple M…" thì dùng bản `arm64`; dòng "Processor: Intel" thì dùng bản `x64`.
 
 ## Cập nhật và gỡ cài đặt (Windows)
 
