@@ -8,11 +8,18 @@ Bộ ứng dụng văn phòng chạy ngay trên máy: **Văn bản** (.docx), **
 
 ## ⬇️ Tải về
 
-**[Tải bản mới nhất](https://github.com/TakiAcademy-AI/taki-office-viet-releases/releases/latest)**: chọn tệp `TAKI-Office-Viet-<phiên bản>-win-x64.exe` ở mục **Assets**.
+**[Tải bản mới nhất](https://github.com/TakiAcademy-AI/taki-office-viet-releases/releases/latest)**, rồi chọn tệp ở mục **Assets**:
 
-Cần Windows 10 hoặc 11 bản 64-bit, ổ đĩa còn trống khoảng 600 MB.
+| Hệ điều hành | Tệp |
+|---|---|
+| Windows 10/11 (64-bit) | `TAKI-Office-Viet-<phiên bản>-win-x64.exe` |
+| Ubuntu, Debian (64-bit) | `TAKI-Office-Viet-<phiên bản>-linux-amd64.deb` |
+| Linux khác (64-bit) | `TAKI-Office-Viet-<phiên bản>-linux-x86_64.AppImage` |
+| macOS | sắp có |
 
-## Cài đặt
+Cần ổ đĩa còn trống khoảng 600 MB.
+
+## Cài đặt trên Windows
 
 1. Mở tệp `.exe` vừa tải về.
 2. Nếu Windows hiện **"Windows protected your PC"**, bấm **More info**, rồi **Run anyway**. Cảnh báo này xuất hiện vì bộ cài chưa được ký số.
@@ -22,7 +29,12 @@ Cần Windows 10 hoặc 11 bản 64-bit, ổ đĩa còn trống khoảng 600 MB.
 - Bộ cài **không đổi** chương trình mở tệp mặc định của máy. TAKI Office Việt được thêm vào menu **«Mở bằng»**: bấm phải chuột vào tệp → «Mở bằng».
 - Muốn luôn mở một loại tệp bằng TAKI Office Việt: bấm phải chuột vào tệp → «Mở bằng» → «Chọn ứng dụng khác» → TAKI Office Việt → «Luôn dùng ứng dụng này».
 
-## Cập nhật và gỡ cài đặt
+## Cài đặt trên Linux
+
+- **Ubuntu/Debian:** `sudo apt install ./TAKI-Office-Viet-<phiên bản>-linux-amd64.deb`
+- **AppImage:** `chmod +x TAKI-Office-Viet-<phiên bản>-linux-x86_64.AppImage` rồi chạy tệp. Một số bản phân phối cần cài thêm `libfuse2`.
+
+## Cập nhật và gỡ cài đặt (Windows)
 
 - **Cập nhật:** tải bản mới ở trang trên rồi cài đè lên bản cũ. Ứng dụng chưa có chức năng tự cập nhật. Cài đặt, danh sách tệp gần đây và bản nháp khôi phục được giữ nguyên.
 - **Gỡ cài đặt:** vào Settings → Apps → TAKI Office Việt → Uninstall. Dữ liệu ở `%APPDATA%\taki-office-viet` được giữ lại; xoá thư mục này nếu muốn xoá sạch.
