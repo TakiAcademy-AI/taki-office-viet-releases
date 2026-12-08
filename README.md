@@ -6,6 +6,10 @@ Bộ ứng dụng văn phòng chạy ngay trên máy: **Văn bản** (.docx), **
 - Không cần mạng, không cần tài khoản, không cần cài Microsoft Office.
 - Tài liệu chỉ nằm trên máy của bạn.
 
+![Trang chủ TAKI Office Việt](anh/01-trang-chu.png)
+
+Xem thêm ảnh ở mục [Ảnh chụp ứng dụng](#ảnh-chụp-ứng-dụng).
+
 ## ⬇️ Tải về
 
 **[Tải bản mới nhất](https://github.com/TakiAcademy-AI/taki-office-viet-releases/releases/latest)**, rồi chọn tệp ở mục **Assets**:
@@ -19,6 +23,24 @@ Bộ ứng dụng văn phòng chạy ngay trên máy: **Văn bản** (.docx), **
 | macOS, máy Intel | `TAKI-Office-Viet-<phiên bản>-mac-x64.dmg` |
 
 Cần ổ đĩa còn trống khoảng 600 MB.
+
+## Ảnh chụp ứng dụng
+
+Bấm vào ảnh để xem cỡ lớn.
+
+| Văn bản (.docx) | Bảng tính (.xlsx) | Trình chiếu (.pptx) |
+|---|---|---|
+| [![Soạn văn bản, có dàn ý bên trái](anh/10-word-soan-thao.png)](anh/10-word-soan-thao.png) | [![Bảng tính thu chi](anh/20-excel-bang-tinh.png)](anh/20-excel-bang-tinh.png) | [![Chỉnh sửa trang trình chiếu](anh/30-powerpoint-chinh-sua.png)](anh/30-powerpoint-chinh-sua.png) |
+| Soạn thảo, dàn ý theo đề mục | Công thức, định dạng số kiểu Việt Nam | Sửa từng trang, định dạng chữ, chèn hình |
+| **PDF** | **HTML** | **Markdown** |
+| [![Đọc và chú thích PDF](anh/40-pdf-doc-chu-thich.png)](anh/40-pdf-doc-chu-thich.png) | [![Sửa mã HTML và xem trước](anh/50-html-ma-va-xem-truoc.png)](anh/50-html-ma-va-xem-truoc.png) | [![Markdown chia đôi màn hình](anh/51-markdown-chia-doi.png)](anh/51-markdown-chia-doi.png) |
+| Đọc, đánh dấu, ghi chú, tổ chức trang | Sửa mã, xem trước ngay bên cạnh | Viết bên trái, xem kết quả bên phải |
+| **Trình chiếu toàn màn hình** | **Nhận dạng chữ (OCR) trong PDF** | **Phân tích dữ liệu bảng tính** |
+| [![Trình chiếu](anh/31-trinh-chieu.png)](anh/31-trinh-chieu.png) | [![OCR tiếng Việt cho PDF](anh/93-pdf-ocr.png)](anh/93-pdf-ocr.png) | [![Phân tích dữ liệu](anh/94-excel-phan-tich.png)](anh/94-excel-phan-tich.png) |
+| Trình bày ngay trong ứng dụng | Lấy chữ tiếng Việt từ bản scan | Tạo biểu đồ từ vùng dữ liệu |
+| **Thiết kế trang chiếu** | **Chế độ tối** | |
+| [![Thiết kế trình chiếu](anh/97-powerpoint-thiet-ke.png)](anh/97-powerpoint-thiet-ke.png) | [![Chế độ tối](anh/73-che-do-toi.png)](anh/73-che-do-toi.png) | |
+| Chủ đề màu, phông chữ, cỡ trang 16:9 hoặc 4:3 | Đổi sáng / tối trong Cài đặt | |
 
 ## Cài đặt trên Windows
 
