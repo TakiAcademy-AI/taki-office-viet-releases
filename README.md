@@ -15,7 +15,8 @@ Bộ ứng dụng văn phòng chạy ngay trên máy: **Văn bản** (.docx), **
 | Windows 10/11 (64-bit) | `TAKI-Office-Viet-<phiên bản>-win-x64.exe` |
 | Ubuntu, Debian (64-bit) | `TAKI-Office-Viet-<phiên bản>-linux-amd64.deb` |
 | Linux khác (64-bit) | `TAKI-Office-Viet-<phiên bản>-linux-x86_64.AppImage` |
-| macOS | sắp có |
+| macOS, máy chip Apple (M1–M4) | `TAKI-Office-Viet-<phiên bản>-mac-arm64.dmg` |
+| macOS, máy Intel | `TAKI-Office-Viet-<phiên bản>-mac-x64.dmg` |
 
 Cần ổ đĩa còn trống khoảng 600 MB.
 
@@ -33,6 +34,18 @@ Cần ổ đĩa còn trống khoảng 600 MB.
 
 - **Ubuntu/Debian:** `sudo apt install ./TAKI-Office-Viet-<phiên bản>-linux-amd64.deb`
 - **AppImage:** `chmod +x TAKI-Office-Viet-<phiên bản>-linux-x86_64.AppImage` rồi chạy tệp. Một số bản phân phối cần cài thêm `libfuse2`.
+
+## Cài đặt trên macOS
+
+1. Mở tệp `.dmg`, kéo **TAKI Office Viet** vào thư mục **Applications**.
+2. Mở ứng dụng lần đầu, macOS sẽ báo không kiểm tra được ứng dụng (ứng dụng chưa được Apple công chứng). Bấm **Done**, vào **System Settings → Privacy & Security**, bấm **Open Anyway**, rồi xác nhận.
+3. Nếu macOS báo ứng dụng "bị hỏng", mở Terminal và chạy lệnh dưới đây, rồi mở lại ứng dụng:
+
+```bash
+xattr -dr com.apple.quarantine "/Applications/TAKI Office Viet.app"
+```
+
+Không biết máy dùng chip gì: bấm  → **About This Mac**. Dòng "Chip: Apple M…" thì dùng bản `arm64`; dòng "Processor: Intel" thì dùng bản `x64`.
 
 ## Cập nhật và gỡ cài đặt (Windows)
 
