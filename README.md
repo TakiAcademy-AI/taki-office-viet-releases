@@ -1,0 +1,44 @@
+# TAKI Office Việt — bản cài đặt
+
+Bộ ứng dụng văn phòng chạy ngay trên máy: **Văn bản** (.docx), **Bảng tính** (.xlsx, .csv), **Trình chiếu** (.pptx), **PDF**, **HTML** và **Markdown**.
+
+- Miễn phí, không quảng cáo, không cần key kích hoạt.
+- Không cần mạng, không cần tài khoản, không cần cài Microsoft Office.
+- Tài liệu chỉ nằm trên máy của bạn.
+
+## ⬇️ Tải về
+
+**[Tải bản mới nhất](https://github.com/TakiAcademy-AI/taki-office-viet-releases/releases/latest)**: chọn tệp `TAKI-Office-Viet-<phiên bản>-win-x64.exe` ở mục **Assets**.
+
+Cần Windows 10 hoặc 11 bản 64-bit, ổ đĩa còn trống khoảng 600 MB.
+
+## Cài đặt
+
+1. Mở tệp `.exe` vừa tải về.
+2. Nếu Windows hiện **"Windows protected your PC"**, bấm **More info**, rồi **Run anyway**. Cảnh báo này xuất hiện vì bộ cài chưa được ký số.
+3. Làm theo các bước trên màn hình rồi bấm **Hoàn tất**.
+
+- Bộ cài chỉ cài cho tài khoản Windows đang dùng, nên không cần quyền quản trị.
+- Bộ cài **không đổi** chương trình mở tệp mặc định của máy. TAKI Office Việt được thêm vào menu **«Mở bằng»**: bấm phải chuột vào tệp → «Mở bằng».
+- Muốn luôn mở một loại tệp bằng TAKI Office Việt: bấm phải chuột vào tệp → «Mở bằng» → «Chọn ứng dụng khác» → TAKI Office Việt → «Luôn dùng ứng dụng này».
+
+## Cập nhật và gỡ cài đặt
+
+- **Cập nhật:** tải bản mới ở trang trên rồi cài đè lên bản cũ. Ứng dụng chưa có chức năng tự cập nhật. Cài đặt, danh sách tệp gần đây và bản nháp khôi phục được giữ nguyên.
+- **Gỡ cài đặt:** vào Settings → Apps → TAKI Office Việt → Uninstall. Dữ liệu ở `%APPDATA%\taki-office-viet` được giữ lại; xoá thư mục này nếu muốn xoá sạch.
+
+## Kiểm tra tệp tải về
+
+Mỗi bản phát hành có ghi mã **SHA-256**. Để kiểm tra tệp đã tải về, mở PowerShell và chạy:
+
+```powershell
+Get-FileHash .\TAKI-Office-Viet-0.8.0-win-x64.exe -Algorithm SHA256
+```
+
+Nếu mã khác với mã ghi ở trang phát hành, đừng cài tệp đó.
+
+TAKI Office Việt miễn phí. Ai thu tiền của bạn để cài hay "kích hoạt" thì đó không phải là nhóm phát triển.
+
+## Giấy phép
+
+MIT, xem [LICENSE](LICENSE).
