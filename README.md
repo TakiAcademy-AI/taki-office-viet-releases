@@ -52,12 +52,9 @@ Bấm vào ảnh để xem cỡ lớn. Tài liệu trong ảnh là dữ liệu m
 ## Cài đặt trên macOS
 
 1. Mở tệp `.dmg`, kéo **TAKI Office Viet** vào thư mục **Applications**.
-2. Mở ứng dụng lần đầu, macOS sẽ báo không kiểm tra được ứng dụng (ứng dụng chưa được Apple công chứng). Bấm **Done**, vào **System Settings → Privacy & Security**, bấm **Open Anyway**, rồi xác nhận.
-3. Nếu macOS báo ứng dụng "bị hỏng", mở Terminal và chạy lệnh dưới đây, rồi mở lại ứng dụng:
-
-```bash
-xattr -dr com.apple.quarantine "/Applications/TAKI Office Viet.app"
-```
+2. Mở ứng dụng từ Launchpad hoặc thư mục **Applications**. Từ bản 0.9.0, ứng dụng được ký số (Developer ID) và Apple công chứng (notarize), nên macOS mở ngay, không cần bấm **Open Anyway** hay chạy lệnh Terminal.
+- Có thể dùng tệp `.zip` thay cho `.dmg`: giải nén rồi kéo ứng dụng vào **Applications**.
+- Bản 0.8.0 trở về trước chưa được công chứng: lần đầu mở, vào **System Settings → Privacy & Security**, bấm **Open Anyway**; nếu macOS báo ứng dụng "bị hỏng", chạy `xattr -dr com.apple.quarantine "/Applications/TAKI Office Viet.app"` trong Terminal.
 
 Không biết máy dùng chip gì: bấm menu Apple (góc trên bên trái) → **About This Mac**. Dòng "Chip: Apple M…" thì dùng bản `arm64`; dòng "Processor: Intel" thì dùng bản `x64`.
 
